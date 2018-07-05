@@ -10,3 +10,6 @@ Teilnehmer:
 * Martin Stähr
 * Thomas Schnaak
 * Sven Ivan Julian Kästle
+* Mirjam Labrenz
+
+
