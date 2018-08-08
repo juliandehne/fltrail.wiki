@@ -15,9 +15,17 @@ Aus den Bewertungen der Gruppenpeers wird eine Zensur hergeleitet. Die Bewertung
 * maschinelles Lernen (Fachbereich Informatik) - Die Varianz aller möglichen Teilmengen unter Ausschluss eines Peers wird berechnet und bei einem Ergebnis größer der Standardabweichung zwischen allen Varianzen, wird der ausgeschlossene Peer als Cheater betrachtet.
 * Metropolisalgorithmus (Fachbereich Physik) - Auf Grundlage einer Monte-Carlo-Simulation werden Datenpunkte, die sich in die bisherigen Datenpunkte eingliedern in den Datensatz aufgenommen und Datenpunkte, die nicht in einem bestimmten Abstand zur Häufung liegen, werden bei steigendem Abstand mit sinkender Wahrscheinlichkeit in die Datenmenge aufgenommen. Die nicht aufgenommenen Datenpunkte werden als Cheater betrachtet und jeder Punkt spiegelt den Durchschnitt der Peer-Einschätzungen wider.
 * Median (Fachbereich Statistik) - Durch das Sortieren aller Bewertungen nach Größe des arithmetischen Mittels in einer Liste, wird das mittlere Element der Liste als Bewertung genutzt. Dieser Vorgang ist der am wenigsten betrugssichere von den hier beschriebenen, ist aber auch in sehr kleinen Datenmengen nutzbar.
+
 Ohne Betrugsschutz ergibt sich die Zensur des workRatings als 6 minus Mittel der Einschätzungen.
 Als Betrugsschutz wurde die Option des maschinellen Lernens und der Median implementiert. Der Metropolisalgorithmus bedarf einer großen Teilnahme von Studenten an der Bewertung ihrer Peers, was ich derzeit für unwahrscheinlich halte und daher keine Priorität darin setze diesen Lösungsansatz zu verfolgen.
-Als Betrug werden dabei die „reprocity Effekte“ gesehen. „Reciprocity effects“ (Cheng, Warren 1997 + Pond, Ul-Haq, Wade 1995 + Williams 1992) sind 1. hohes Rating für Freunde 2. hohes rating für eigene Gruppe 3. hohes Rating für Dominante Gruppenmitglieder 4. hoher Profit von hoher Anstrengung eigener Gruppenmitglieder. Diese Effekte haben bei ausreichnd großer Teilnehmerzahl eine Auswirkung von etwa einem Prozent auf das Endergebnis, bei kleiner Teilnehmerzahl sind die Auswirkungen bis zu 33% groß. (Reciprocity as a Source of Bias in Multiple Peer Assessment of Group Work von Douglas Magin) 
+
+Als Betrug werden dabei die „reprocity Effekte“ gesehen. „Reciprocity effects“ (Cheng, Warren 1997 + Pond, Ul-Haq, Wade 1995 + Williams 1992) sind 
+1. hohes Rating für Freunde 
+2. hohes rating für eigene Gruppe 
+3. hohes Rating für Dominante Gruppenmitglieder 
+4. hoher Profit von hoher Anstrengung eigener Gruppenmitglieder. 
+
+Diese Effekte haben bei ausreichnd großer Teilnehmerzahl eine Auswirkung von etwa einem Prozent auf das Endergebnis, bei kleiner Teilnehmerzahl sind die Auswirkungen bis zu 33% groß. (Reciprocity as a Source of Bias in Multiple Peer Assessment of Group Work von Douglas Magin) 
 Reprocity Effekte müssen für eine möglichst genaue Beurteilung des Studenten umgangen werden. Dafür wurde der Cheat-Cheacker geschrieben.
 Der CheatCheacker basiert auf der Annahme, dass Betrugsversuche seltener geschehen als eine ordentliche Bewertung.
 Der Cheatchecker (mit maschinellem Lernen) funktioniert so erst ab mindestens 3 Bewertungen damit die nicht ausgeschlossene Peers noch immer ein sinnvolles Mittel bilden können.
