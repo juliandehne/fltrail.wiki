@@ -1,4 +1,4 @@
-##Assessment
+## Assessment
 Für die Benotung eines Projekts werden **3 Kompetenzgebiete** überprüft: Fachkompetenz, personale Kompetenz und die Kompetenz zum wissenschaftlichen Arbeiten. Für diese 3 Gebiete wurde sich hier entschieden, da dies Kernkompetenzen für wissenschaftliches Arbeitn in Hochschulen sind.
 
 ### Fachkompetenz
@@ -8,7 +8,7 @@ Das Absolvieren eines Tests zieht eine Benotung nach sich, in Ahnlehnung an das 
 Multiple Choice Tests wurden implementiert für eine schnelle maschinelle Vergleichbarkeit und für ein hohes Maß an Objektivität.
 Die Quizzes werden mit 1 (vollständig richtig) oder 0 (nicht vollständig richtig) bewertet.
 
-###personale Kompetenz
+### personale Kompetenz
 Der Trend in höherer Bildung ging von Wissenserwerb in speziellen Gebieten zu problembasierten Lernen mit professionellen Fähigkeiten, also Lernen im real-life Kontext. Dafür ist es nötig Individuen zur Selbstregulation, Autonomie, eigenständigen Denken und Kommunikativität zu erziehen. (The Use of Self-, Peer- and Co-assessment in Higher Education von F. Dochy, M. Segers, D. Slujsmans)
 So wird in diesem Tool von den einzelnen Gruppenmitgliedern (Gruppenpeers) eines Projekts erfragt, wie stark die folgenden Kompetenzen auf einer Skala von 1(schwach bis gar nicht ausgeprägt) bis 5 (stark ausgeprägt) vorhanden sind: Verantwortungsbewusstsein, Anteil am Endergebnis, Kooperationsbereitschaft, Diskussionsfähigkeit, Selbstständigkeit.
 Aus den Bewertungen der Gruppenpeers wird eine Zensur hergeleitet. Die Bewertung geschieht bestmöglich betrugssicher mittels einer der folgenden Methoden:
@@ -30,5 +30,5 @@ Reprocity Effekte müssen für eine möglichst genaue Beurteilung des Studenten 
 Der CheatCheacker basiert auf der Annahme, dass Betrugsversuche seltener geschehen als eine ordentliche Bewertung.
 Der Cheatchecker (mit maschinellem Lernen) funktioniert so erst ab mindestens 3 Bewertungen damit die nicht ausgeschlossene Peers noch immer ein sinnvolles Mittel bilden können.
 
-###Kompetenz zum wissenschaftlichen Arbeiten
+### Kompetenz zum wissenschaftlichen Arbeiten
 Das arithmetische Mittel aus den Zensuren von Fachwissen (Quizzes), personaler Kompetenz(Bewertung der Gruppenpeers) und der Fähigkeit zum wissenschaftlichem Arbeiten (Bewertung des Projekts von Projektpeers) ergibt eine vollständige Zensur.
