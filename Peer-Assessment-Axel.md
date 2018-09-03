@@ -31,4 +31,5 @@ Der CheatCheacker basiert auf der Annahme, dass Betrugsversuche seltener gescheh
 Der Cheatchecker (mit maschinellem Lernen) funktioniert so erst ab mindestens 3 Bewertungen damit die nicht ausgeschlossene Peers noch immer ein sinnvolles Mittel bilden können.
 
 ### Kompetenz zum wissenschaftlichen Arbeiten
+Hier werden die Ausarbeitungen der Gruppe als Gesamtprodukt von wenigstens einer anderen Gruppe bewertet. Um Jedem Studenten wenigstens eine solche Bewertung in Aufgabe zu stellen, werden die GruppenIDs des Projekts ausgelesen. Die Gruppe, die nach der des Studenten ausgelesen wird, wird vom Studenten bewertet. Sollte der Student in der letzten Gruppe sein, die ausgelesen wurde, wird die erste Gruppe gewählt.
 Das arithmetische Mittel aus den Zensuren von Fachwissen (Quizzes), personaler Kompetenz(Bewertung der Gruppenpeers) und der Fähigkeit zum wissenschaftlichem Arbeiten (Bewertung des Projekts von Projektpeers) ergibt eine vollständige Zensur.
