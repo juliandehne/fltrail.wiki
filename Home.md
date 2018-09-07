@@ -19,4 +19,5 @@ Das hier vorgestellte Tool FLTrail soll Projekt und Gruppenarbeiten unterstütze
 3. **Dossier und Feedbackphase** : In meist mehreren Iterationen wird eine Forschungsfrage und ein Dossier entwickelt während die Teilnehmer einer Gruppe sich gegenseitig immer wieder Rückmeldungen geben können.
 4. **Durchführung** : Die Forschungsfrage wird bearbeitet
 5. **Bewertung** : Am Ende des Projekts wird die Arbeit innerhalb der Gruppe bewertet, das Ergebnis sowie der Erkenntnisgewinn der Teilnehmer und das Ergebnis dem Projektleiter zur Verfügung gestellt.
+
 Die einzelnen Phasen sind disjunkt voneinander und werden vom Projektleiter bestimmt.
