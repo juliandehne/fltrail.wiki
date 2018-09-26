@@ -1,9 +1,11 @@
 # Einleitung
 
-# Research Report
+# Recherche
 
-# Ablagesysteme für Dateien
+## Research Report
 
-# Entwicklungsprozess und Recherche
+## Ablagesysteme für Dateien
+
+# Entwicklungsprozess
 
 # Ausblick
