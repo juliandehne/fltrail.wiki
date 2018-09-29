@@ -166,9 +166,16 @@ DAO und Serviceklassen wurden mit JUnit Tests abgesichert. Die Tests erstellen T
 
 Das Modul verwendet zwei externe Frameworks:
 
-commonmark-java für die umwandlung von Markdown zu HTML, es wird in den Konstruktoren der Projectdescription und des Journals verwendet. Die aus der Datenbank entnommenen Markdown Texte werden damit in HTML Strings umgewandelt und zusätzlich an den Objekten gespeichert. Im Frontend werden sie dann an den entsprechenden Stellen eingefügt.
+commonmark-java für die Umwandlung von Markdown zu HTML, es wird in den Konstruktoren der Projectdescription und des Journals verwendet. Die aus der Datenbank entnommenen Markdown Texte werden damit in HTML Strings umgewandelt und zusätzlich an den Objekten gespeichert. Im Frontend werden sie dann an den entsprechenden Stellen eingefügt.
 
 Markdown2Pdf für die Umwandlung von Markdown zu PDF. Alle Markdown Texte die dem Export hinzugefügt werden sollen werden in einen String gespeichert und an Markdown2Pdf übergeben. Das Framework liefert, dann ein Byte Array, aus welchem die Datei erstellt werden kann. Die Schnittstelle zu Markdown2Pdf verwendet einfache Lambda Ausdrücke.
 
-
 ## Anmerkungen
+
+Der PDF Export sollte die Abschnitte des Researchreports mit den passenden Tagebucheinträgen kombinieren. Die Funktionen hierfür sind im Backend teilweise implementiert. Auch sollte der Reseachreport in das EPortfolio Objekt für das Assessment hinzugefügt werden. Die Schnittstelle zum Abruf der Reports war zum Zeitpunkt der Abgabe noch nicht fertig. 
+
+Auch sollte der Export das Byte-Array direkt Base64 kodiert durch die Rest Schnittstelle schicken. Anschließend sollte das Ergebnis im Frontend  zu einer Datei umgewandelt und angezeigt werden. Obwohl auf beiden Seiten der Base64 String gleich war, wurden im Frontend nur leere PDFs erstellt. Als Notlösung wird die Datei jetzt auf der Server zwischengespeichert und als ganzes an Rest gegeben. Wenn die Owncloud fertig implementiert wurde könnte die Datei direkt dort gespeichert werden und nur ein Link weitergereicht werden.
+
+Das Lerntagebuch sieht momentan vor, dass neben jedem Eintrag das Profilbild des Erstellers angezeigt wird, dieses war zum Zeitpunkt der Abgabe noch nicht verfügbar.
+
+Die Test funktionieren nur, wenn die Journal, Link und ProjectDescription Tabellen leer sind, hier sollte Martins InMemory Datenbank verwendet werden.
