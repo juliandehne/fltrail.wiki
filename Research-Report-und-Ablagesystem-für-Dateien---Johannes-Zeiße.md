@@ -43,7 +43,7 @@ Es existieren zum Research Report insgesamt 9 Pages:
 ####Overview
 Auf dieser Seite sollen fertige Research Reports und Feedbacks in Listenform angezeigt werden. (Wurde bisher nur als Placeholder eingeführt). Außerdem kann hier ein gesamter Report hochgeladen werden anstatt die Einzelschritte zur Erstellung zu gehen.
 
-![Overview](https://imgur.com/utZaLAS)
+![Overview](https://imgur.com/a/BqaOXtH)
 
 #### Titel to Auswertung
 
