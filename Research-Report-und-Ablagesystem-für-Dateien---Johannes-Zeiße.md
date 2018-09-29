@@ -40,6 +40,7 @@ Hier werden die Ergebnisse der Forschung ausgwertet
 Nach der Konzeptionsphase und einer kurzen Einführung startete der Implementierungsprozess. Als erstes wurde die Interfaces erstellt um zu zeigen, was gemacht werden soll und um anderen die Möglichkeit zu bieten Anforderungen zu stellen.
 Anschließend wurden im Frontend die Pages erstellt. Die "Startseite" zur Erstellung eines Research Reports finden man im Menü unter dem Punkt "Bericht". Von hieraus gelangt man zuerst auf eine Übersichtsseite.
 Es existieren zum Research Report insgesamt 9 Pages. Für die Pages wurde jeweils eine JSP erstellt.Um das Design einheitlich und komfortabel zu gestalten wurde für die 8 Pages der Kategorien eine design CSS Datei erstellt die in Kombination mit Grid für einen optimalen Aufbau sorgen soll. Die Übersichtsseite hat eine eigene CSS erhalten.
+Alle Datein des FE sind in "../webapp/researchReport" zu finden und im BE unter  "../modules/researchreport"
 
 #### Overview
 Auf dieser Seite sollen fertige Research Reports und Feedbacks in Listenform angezeigt werden. (Wurde bisher nur als Placeholder eingeführt). Außerdem kann hier ein gesamter Report hochgeladen werden anstatt die Einzelschritte zur Erstellung zu gehen. 
@@ -51,13 +52,55 @@ Auf dieser Seite sollen fertige Research Reports und Feedbacks in Listenform ang
 
 #### Titel to Auswertung
 
-Bei den 8 Pages mit den jeweiligen Kategorien ist ein Editor wie im "EPortfolie" eingerichtet. Dabei handelt es sich um [InscrybMDE](https://github.com/Inscryb/inscryb-markdown-editor). Sobald der Button 
+Bei den 8 Pages mit den jeweiligen Kategorien ist ein Editor wie im "EPortfolie" eingerichtet. Dabei handelt es sich um [InscrybMDE](https://github.com/Inscryb/inscryb-markdown-editor). Sobald der Button "Speichern & weiter" gedrückt wird, wird der aktuelle Text der im Editor steht gespeichert. Dabei wird in der DB in die Tabelle "researchReport" ein neuer Eintrag geschrieben. Diese Tabelle hat die Spalten:
+* ID - Id des jeweiligen Eintrages - Fortlaufend
+* groupId - Id der Gruppe des Authors des jeweiligen Eintrages, sodass je Gruppe gespeichert wird und nur einer je Gruppe einen Entrag gestelten muss, aber alle Mitglieder es können
+* projectId - Id des Projektes für den der Eintrag gemacht wurde
+* content - Hier wird der Editorinhalt als String abgelegt
+* category - Hier wird die Kategorie des Textes hinterlget aus [TITEL, RECHERCHE, LITERATURVERZEICHNIS, FORSCHUNGSFRAGE, UNTERSUCHUNGSKONZEPT, METHODIK, DURCHFUEHRUNG, AUSWERTUNG] - BSP: Wenn bei "Titel erstellen" speichern gedrückt wird, hat der Eintrag die Kategorie "TITEL"
 
+Weitere Datein im FE:
 * Seitenaufbau in create-[Kategorie-Name].jsp
 * Seitendesign in researchReport.css
 * Funktionalität in createReportNavigation.js und researchReportUpload.js
 
 ![Titel](https://i.imgur.com/QrM9RGW.png)
+
+Im BE in ResearchReportView.js ist festgehalten wohin nach dem Speichern und Zurück-button weitergelitet werden soll. So entfallen Codewiederholungen im FE:
+
+        switch (category) {
+            case TITEL:
+                locationLink = forward ? "create-research.jsp" : "create-title.jsp";
+                break;
+            case RECHERCHE:
+                locationLink = forward ? "create-bibliography.jsp" : "create-research.jsp";
+                break;
+            case LITERATURVERZEICHNIS:
+                locationLink = forward ? "create-question.jsp" : "create-bibliography.jsp";
+                break;
+            case FORSCHUNGSFRAGE:
+                locationLink = forward ? "create-concept.jsp" : "create-question.jsp";
+                break;
+            case UNTERSUCHUNGSKONZEPT:
+                locationLink = forward ? "create-method.jsp" : "create-concept.jsp";
+                break;
+            case METHODIK:
+                locationLink = forward ? "create-process-description.jsp" : "create-method.jsp";
+                break;
+            case DURCHFUEHRUNG:
+                locationLink = forward ? "create-evaluation.jsp" : "create-process-description.jsp";
+                break;
+            case AUSWERTUNG:
+                locationLink = forward ? "create-overview.jsp" : "create-evaluation.jsp";
+                break;
+            default:
+                locationLink = "create-overview.jsp";
+                log.error("Wrong category for locationlink. Acutal category was: {}", category.name());
+        }
+        return new URI("../researchReport/" + locationLink + "?token=" + student + "&projectId=" + project);
+    }
+
+
 
 #### File Upload
 
@@ -70,6 +113,8 @@ Der File-Upload wurde derzeit mit [Filepond](https://pqina.nl/filepond/) anstatt
 * href="https://unpkg.com/filepond-plugin-image-preview/dist/filepond-plugin-image-preview.css" rel="stylesheet" für das Design von Filepond Image Preview
 * src="https://unpkg.com/filepond-plugin-image-preview/dist/filepond-plugin-image-preview.js"
 für die Funktionalität von Filepond Image Preview
+
+In der researchReportUpload.js werden die Konfigurationen für den Serverpfad und die Plugins hinterlegt.
 
 ![Upload](https://i.imgur.com/F7QUIjC.png)
 
