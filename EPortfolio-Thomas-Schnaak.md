@@ -46,3 +46,30 @@ Sowohl die Projektbeschreibung als auch die Tagebucheinträge sollen zur Bewertu
 Es soll die Möglichkeit geben das Lerntagebuch und die Projektbeschreibung zu exportieren etwa als HTML oder PDF.
 
 ## Umsetzung
+
+Der finale Commit für das Modul befindet sich im IJournalImplementation Branch
+
+### Frontend
+
+Die Seiten sind unter dem Menüpunkt E Portfolio zu erreichen, dieser sollte nach der Gruppenformation freigeschaltet sein.
+
+![alt_text](images/GF-Notes1.png "image_tooltip")
+
+Die Seite beinhaltet zwei Tabs, der Projektbeschreibung und dem Lerntagebuch. Auf der Projektbeschreibungsseite wird die vom Studenten erstellt Beschreibung angezeigt. Dabei wird der in Markdown geschriebene Text im backend in HTML umgewandelt und über die REST-Schnittstelle zurückgegeben. Wurde noch keine Beschreibung erstellt, steht an dieser Stelle ein Standardtext.
+
+Über dem Bearbeiten Knopf gelangt man zu der Beschreibung bearbeiten Seite, über Abschließen kann die Beschreibung zur Bewertung freigegeben werden. Bei Betätigung des Knopfes erscheint ein Bestätigungsdialog, sollte dieser bestätigt werden, kann die Beschreibung nicht mehr bearbeitet werden.
+
+Über den Exportknopf kann eine PDF Datei heruntergeladen werden, welche die Beschreibung und das Lerntagebuch enthält.
+
+Am rechten Rand der Seite befinden sich die Links, diese können über den Mülleimer Knopf gelöscht und über + hinzugefügt werden. Die Anzeige der Gruppenmitglieder an der Seite wurde nicht umgesetzt, da die Seite nicht öffentlich ist und nur von der Projektübersicht erreichbar ist. Dort werden die Gruppenmitglieder und Interaktionsmöglichkeiten mit diesen bereits angezeigt.
+
+![alt_text](images/GF-Notes3.png "image_tooltip")
+
+Über den Lerntagebuch Tab wird das Lerntagebuch geöffnet, dort werden die bisher erstellten Tagebucheinträge, nach Erstellungsdatum sortiert, angezeigt. Die Tagebücher können nach gefiltert werden, dabei können entweder nur die eigenen Einträge oder die Einträge der gesamten Gruppe angezeigt werden. Jeder Eintrag kann über den Abschließen Knopf zur Bewertung freigegeben werden. Noch nicht abgeschlossene Einträgen können über den Bearbeiten Knopf verändert werden. Über "Neu" können neue Einträge erstellt werden.
+
+![alt_text](images/GF-Notes4.png "image_tooltip")
+
+Die Seiten zum Erstellen und Bearbeiten der Beschreibung und der Tagebucheinträge sind ähnlich aufgebaut. Der zentrale Bestandteil ist der Markdown Editor. Auf der Tagebuchseite können zusätzlich Sichtbarkeit und Kategorie ausgewählt werden. Als Markdown Editor wurde nicht SimpleMDE, sondern [InscrybMDE](https://github.com/Inscryb/inscryb-markdown-editor) verwendet, dieser basiert auf SimpleMDE wird aber aktuell noch gewartet.
+
+
+### Backend
