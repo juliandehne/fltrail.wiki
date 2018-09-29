@@ -73,3 +73,103 @@ Die Seiten zum Erstellen und Bearbeiten der Beschreibung und der Tagebucheinträ
 
 
 ### Backend
+
+Die Rest Schnittstelle bietet folgende Funktionen:
+
+
+<table>
+  <tr>
+   <td>URL
+   </td>
+   <td>Beschreibung
+   </td>
+  </tr>
+  <tr>
+   <td>/projectdescription/{projektID}/{studentID}
+   </td>
+   <td>Liefert das Projectdescription Objekt zu dem abgefragten Studenten und Projekt. Dieses beinhaltet den Beschreibungstext als html und markdown text, die Links und einige Metadaten.
+   </td>
+  </tr>
+  <tr>
+   <td>/projectdescription/saveText
+   </td>
+   <td>Speichert den Projektbeschreibungstext. Die Parameter werden über ein Formular übergeben.
+   </td>
+  </tr>
+  <tr>
+   <td>/projectdescription/addLink
+   </td>
+   <td>Fügt einen Link zur Projektbeschreibung hinzu. Die Parameter werden über ein Formular übergeben.
+   </td>
+  </tr>
+  <tr>
+   <td>/projectdescription/deleteLink
+   </td>
+   <td>Löscht einen Link.
+   </td>
+  </tr>
+  <tr>
+   <td>/projectdescription/close
+   </td>
+   <td>Gibt eine Projektbeschreibung zur Bewertung frei.
+   </td>
+  </tr>
+  <tr>
+   <td>/journal/{id}
+   </td>
+   <td>Liefert den Lerntagebucheintrag mit der entsprechenden ID.
+   </td>
+  </tr>
+  <tr>
+   <td>/journal//journals/{student}/{projekt}/{filter}
+   </td>
+   <td>Liefert alle Tagebucheinträge für den Studenten für das Projekt. (Filter OWN) oder alle Einträge der Gruppe. (Filter ALL) 
+   </td>
+  </tr>
+  <tr>
+   <td>/journal/save
+   </td>
+   <td>Speichert den Eintrag. Die Parameter werden über ein Formular übergeben.
+   </td>
+  </tr>
+  <tr>
+   <td>/journal/delete/{id}
+   </td>
+   <td>Löscht den entsprechenden Eintrag.
+   </td>
+  </tr>
+  <tr>
+   <td>/journal/close
+   </td>
+   <td>Gibt einen Tagebucheintrag zur Bewertung frei.
+   </td>
+  </tr>
+  <tr>
+   <td>/eportfolio/pdf/{student}/{projekt}
+   </td>
+   <td>Liefert eine PDF Datei, gefüllt mit der Projektbeschreibung und den Tagebucheinträgen
+   </td>
+  </tr>
+</table>
+
+
+
+### Architektur
+
+Für das Modul sind insgesamt drei Datenbanktabellen nötig, diese können über das journal.sql Skript erstellt werden.
+
+Die Architektur des Backends richtet sich nach den DAO-Service und MVC Design Patterns. Für jede Tabelle existiert eine DAO Klasse, welche sich um die grundlegenden Datenbankzugriffe kümmern. Die Klassen JounrnalService und ProjectdescriptionServie verbinden die DAOs mit der Views, IJournal verantwortet die Schnittstellen zu den anderen Modulen. Die Rest Schnittstellen werden in den Views implementiert.
+
+DAO und Serviceklassen wurden mit JUnit Tests abgesichert. Die Tests erstellen Testdaten in der Datenbank und führen anschließend die zu testenden Methoden aus. Anschließend werden die Testdaten wieder gelöscht. 
+
+
+### Externe Frameworks
+
+Das Modul verwendet zwei externe Frameworks:
+
+commonmark-java für die umwandlung von Markdown zu HTML, es wird in den Konstruktoren der Projectdescription und des Journals verwendet. Die aus der Datenbank entnommenen Markdown Texte werden damit in HTML Strings umgewandelt und zusätzlich an den Objekten gespeichert. Im Frontend werden sie dann an den entsprechenden Stellen eingefügt.
+
+Markdown2Pdf für die Umwandlung von Markdown zu PDF. Alle Markdown Texte die dem Export hinzugefügt werden sollen werden in einen String gespeichert und an Markdown2Pdf übergeben. Das Framework liefert, dann ein Byte Array, aus welchem die Datei erstellt werden kann. Die Schnittstelle zu Markdown2Pdf verwendet einfache Lambda Ausdrücke.
+
+
+## Anmerkungen
