@@ -15,8 +15,23 @@ Einen Forschungsbericht zu erstellen ist deshlab keine leichte Aufgabe und erfor
 * Methodik
 * Durchführung
 * Auswertung
-### Titel
+
 #### Titel
+Hier wird der Titel des Forschungsberichtes festgelegt
+#### Recherche
+Hier wird der aktuelle Stand der Forschung zu dem gewählten Thema erfasst
+#### Literaturverzeichnis
+Hier werden alle Quellen aufgelistet die für die recherche gebraucht wurden
+#### Forschungsfrage
+Hier wird die zu bearbeitende Forschungsfrage definiert
+#### Untersuchungskonzept
+-
+#### Methodik
+Hier wird die Methodik beschrieben, mit der gearbeitet werden soll
+#### Durchführung
+Hier wird die Durchführung der Forschung/des Forschungsprojektes beschrieben
+#### Auswertung
+Hier werden die Ergebnisse der Forschung ausgwertet
 
 ## Ablagesysteme für Dateien
 
