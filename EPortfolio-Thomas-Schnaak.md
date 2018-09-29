@@ -28,8 +28,7 @@ Mögliche Editoren sind:
 
 In diesem Modul soll nur das Lerntagebuch umgesetzt werden. Fragebögen können aber möglicherweise mithilfe der [Quizzes](https://github.com/juliandehne/fltrail/wiki/Peer-Assessment-Axel) umgesetzt werden.
 
-![Bild](images/GF-Notes0.png "image_tooltip")
-
+![test](https://i.imgur.com/yFj0I3X.png)
 
 Das Lerntagebuch soll in Blogform gehalten werden. Es soll eine Seite geben, auf der alle Einträge des Nutzers, sowie alle Beiträge von Gruppenmitgliedern, sofern sie die passenden
 
@@ -53,7 +52,7 @@ Der finale Commit für das Modul befindet sich im IJournalImplementation Branch
 
 Die Seiten sind unter dem Menüpunkt E Portfolio zu erreichen, dieser sollte nach der Gruppenformation freigeschaltet sein.
 
-![alt_text](images/GF-Notes1.png "image_tooltip")
+![desc](https://i.imgur.com/7USd8Wt.png)
 
 Die Seite beinhaltet zwei Tabs, der Projektbeschreibung und dem Lerntagebuch. Auf der Projektbeschreibungsseite wird die vom Studenten erstellt Beschreibung angezeigt. Dabei wird der in Markdown geschriebene Text im backend in HTML umgewandelt und über die REST-Schnittstelle zurückgegeben. Wurde noch keine Beschreibung erstellt, steht an dieser Stelle ein Standardtext.
 
@@ -63,11 +62,11 @@ Die Seite beinhaltet zwei Tabs, der Projektbeschreibung und dem Lerntagebuch. Au
 
 Am rechten Rand der Seite befinden sich die Links, diese können über den Mülleimer Knopf gelöscht und über + hinzugefügt werden. Die Anzeige der Gruppenmitglieder an der Seite wurde nicht umgesetzt, da die Seite nicht öffentlich ist und nur von der Projektübersicht erreichbar ist. Dort werden die Gruppenmitglieder und Interaktionsmöglichkeiten mit diesen bereits angezeigt.
 
-![alt_text](images/GF-Notes3.png "image_tooltip")
+![journal](https://i.imgur.com/jeO9aUm.png)
 
 Über den Lerntagebuch Tab wird das Lerntagebuch geöffnet, dort werden die bisher erstellten Tagebucheinträge, nach Erstellungsdatum sortiert, angezeigt. Die Tagebücher können nach gefiltert werden, dabei können entweder nur die eigenen Einträge oder die Einträge der gesamten Gruppe angezeigt werden. Jeder Eintrag kann über den Abschließen Knopf zur Bewertung freigegeben werden. Noch nicht abgeschlossene Einträgen können über den Bearbeiten Knopf verändert werden. Über "Neu" können neue Einträge erstellt werden.
 
-![alt_text](images/GF-Notes4.png "image_tooltip")
+![edit](https://i.imgur.com/C68cVti.png)
 
 Die Seiten zum Erstellen und Bearbeiten der Beschreibung und der Tagebucheinträge sind ähnlich aufgebaut. Der zentrale Bestandteil ist der Markdown Editor. Auf der Tagebuchseite können zusätzlich Sichtbarkeit und Kategorie ausgewählt werden. Als Markdown Editor wurde nicht SimpleMDE, sondern [InscrybMDE](https://github.com/Inscryb/inscryb-markdown-editor) verwendet, dieser basiert auf SimpleMDE wird aber aktuell noch gewartet.
 
