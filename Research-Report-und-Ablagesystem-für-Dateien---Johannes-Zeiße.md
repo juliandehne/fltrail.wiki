@@ -16,6 +16,7 @@ Einen Forschungsbericht zu erstellen ist deshlab keine leichte Aufgabe und erfor
 * Durchführung
 * Auswertung
 
+Es folgt eine Kurzbschreibung zu jeder Kategorie:
 #### Titel
 Hier wird der Titel des Forschungsberichtes festgelegt
 #### Recherche
@@ -36,5 +37,14 @@ Hier werden die Ergebnisse der Forschung ausgwertet
 ## Ablagesysteme für Dateien
 
 # Entwicklungsprozess
+Nach der Konzeptionsphase und einer kurzen Einführung startete der Implementierungsprozess. Als erstes wurde die Interfaces erstellt um zu zeigen, was gemacht werden soll und um anderen die Möglichkeit zu bieten Anforderungen zu stellen.
+Anschließend wurden im Frontend die Pages erstellt. Die "Startseite" zur Erstellung eines Research Reports finden man im Menü unter dem Punkt "Bericht". Von hieraus gelangt man zuerst auf eine Übersichtsseite.
+Es existieren zum Research Report insgesamt 9 Pages:
+####Overview
+Auf dieser Seite sollen fertige Research Reports und Feedbacks in Listenform angezeigt werden. (Wurde bisher nur als Placeholder eingeführt). Außerdem kann hier ein gesamter Report hochgeladen werden anstatt die Einzelschritte zur Erstellung zu gehen.
+
+
+####Titel to Auswertung
+
 
 # Ausblick
