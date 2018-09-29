@@ -35,6 +35,7 @@ Hier wird die Durchführung der Forschung/des Forschungsprojektes beschrieben
 Hier werden die Ergebnisse der Forschung ausgwertet
 
 ## Ablagesysteme für Dateien
+### DB vs Cloud
 
 # Entwicklungsprozess
 Nach der Konzeptionsphase und einer kurzen Einführung startete der Implementierungsprozess. Als erstes wurde die Interfaces erstellt um zu zeigen, was gemacht werden soll und um anderen die Möglichkeit zu bieten Anforderungen zu stellen.
