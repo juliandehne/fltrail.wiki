@@ -7,35 +7,29 @@
 
 Forschungsergebnisse werden oft in schriftlicher Form präsentiert. Oft hängt der praktische Nutzen solcher Forschungsarbeiten von ihrer Präsentation ab. Dabei ist ein Forschungsbericht (Research Report) ein schrifltiches Dokument, das Schlüsselaspekte des Forschungsprojektes enthält. Der Forschungsbericht ist ein Medium um die Forschungsergebnisse von Forschungsprojekten mit anderen Menschen in der Wissenschaft zu teilen. Außerdem ist er eine gute Möglichkeit, Forschungsergebnisse für zukünftige Referenzen zu erhalten. Jedoch werden Forschungsergebnisse schnell wegen falscher Präsentation nicht beachtet.
 Einen Forschungsbericht zu erstellen ist deshlab keine leichte Aufgabe und erfordert viel Wissen, und Erfahrung. Er sollte einen logischen und einheitlichen Aufbau haben. Um den Studenten bei der Erstellung solcher Forschungsberichte zu helfen soll eine Schritt-für-Schritt-Erstellung solcher Forschungsberichte implementiert werden. Dabei wird der Student jede erforderliche Kategorie einzeln bearbeiten und zur nächsten weitergelitet. Die kategorien werden hier folgende sein:
-* Titel
-* Recherche
-* Literaturverzeichnis
-* Forschungsfrage
+* Titel - Hier wird der Titel des Forschungsberichtes festgelegt 
+* Recherche - Hier wird der aktuelle Stand der Forschung zu dem gewählten Thema erfasst
+* Literaturverzeichnis - Hier werden alle Quellen aufgelistet die für die recherche gebraucht wurden
+* Forschungsfrage - Hier wird die zu bearbeitende Forschungsfrage definiert
 * Untersuchungskonzept
-* Methodik
-* Durchführung
-* Auswertung
+* Methodik - Hier wird die Methodik beschrieben, mit der gearbeitet werden soll
+* Durchführung - Hier wird die Durchführung der Forschung/des Forschungsprojektes beschrieben
+* Auswertung  - Hier werden die Ergebnisse der Forschung ausgwertet  
 
-Es folgt eine Kurzbschreibung zu jeder Kategorie:
-#### Titel
-Hier wird der Titel des Forschungsberichtes festgelegt
-#### Recherche
-Hier wird der aktuelle Stand der Forschung zu dem gewählten Thema erfasst
-#### Literaturverzeichnis
-Hier werden alle Quellen aufgelistet die für die recherche gebraucht wurden
-#### Forschungsfrage
-Hier wird die zu bearbeitende Forschungsfrage definiert
-#### Untersuchungskonzept
--
-#### Methodik
-Hier wird die Methodik beschrieben, mit der gearbeitet werden soll
-#### Durchführung
-Hier wird die Durchführung der Forschung/des Forschungsprojektes beschrieben
-#### Auswertung
-Hier werden die Ergebnisse der Forschung ausgwertet
 
 ## Ablagesysteme für Dateien
-### DB vs Cloud
+Um die Einzelnen Daten zu speichern wird ein Ablagesystem benötigt. Da stellt sich die Frage welches sich am besten eignet.
+### Datenbank vs Cloud
+Um zu entscheiden welche der Möglichkeiten sich besser eignet müssen erst einmal beide Optionen betrachtet werden.
+#### Datenbank
+Bei einer DB bestehen Relationen zwischen den Daten, so existieren keine losen Daten. DBs eignen sich sehr gut für Webanwendungen, wie sie hier geplant sind, da sie sehr leicht zu nutzen und administrieren sind. Außerdem bieten sie eine hohe Sicherheit. Nachteile hierbei ist jedoch einerseits die Umwandlung in BLOBs. Bei kleinen Daten ist dies kein Problem, sollten jedoch Dateien wie Bilder, Präsentationen oder PDFs hinterlegt werden müssen diese erst umgewandelt und beim Zugriff wieder hergestellt werden. Dabei kommt auch der zweite nachteil zum vorschein: DBs können durch diese Umwandlung sehr Memory intensiv sein.  
+So eignen sich eine DB gut wenn die Nutzeranzahl kleiner bleibt oder die Daten nicht eng gekoppelt sein müssen, auch sollten wenig Multimediadateien benötigt werden.
+#### Cloud
+Ein Vorteil einer Cloudlösung ist eine leichte Nutzung. Dazu kommt die entfallende Umwandlung in BLOBs. So bleiben alle Dateien im Ursprungsformat erhalten und eine bessere Perfomance wird erzielt. Dafür ist die Sicherheit viel geringer als bei einer DB. Insbesondere OwnCloud bietet eine Umfangreiche [API](https://doc.owncloud.org/server/10.0/developer_manual/core/ocs-capabilities.html) an die bei der Implementierung hilft.  
+So sollte eine Cloud bei großen Datein und/oder bei vielen Multimedia Dateien genutzt werden.
+#### Ablage-Kombination
+Daruas ergibt sich eine Kombinationslösung für die hier zu entwickelnde Webanwendung. Nutzerdaten wie Name, Passwort und Mailadressen sollten in eine DB gespeichert werden, da diese wenig Speicher benötigen, gekoppelt sind und in der DB sicherer hinterlegt werden können.  
+Für Multimediadateien wie die Forschungsberichte als Txt/PDF oder Bilddateien für die Reports und Profile sollte eine Cloudlösung genutzt werden. Hierbei ist [ownCloud](https://owncloud.org/) zu empfehlen.
 
 # Entwicklungsprozess
 Nach der Konzeptionsphase und einer kurzen Einführung startete der Implementierungsprozess. Als erstes wurde die Interfaces erstellt um zu zeigen, was gemacht werden soll und um anderen die Möglichkeit zu bieten Anforderungen zu stellen.
@@ -53,7 +47,7 @@ Auf dieser Seite sollen fertige Research Reports und Feedbacks in Listenform ang
 
 #### Titel to Auswertung
 
-Bei den 8 Pages mit den jeweiligen Kategorien ist ein Editor wie im "EPortfolie" eingerichtet. Dabei handelt es sich um [InscrybMDE](https://github.com/Inscryb/inscryb-markdown-editor). Sobald der Button "Speichern & weiter" gedrückt wird, wird der aktuelle Text der im Editor steht gespeichert. Dabei wird in der DB in die Tabelle "researchReport" ein neuer Eintrag geschrieben. Diese Tabelle hat die Spalten:
+Bei den 8 Pages mit den jeweiligen Kategorien ist ein Editor wie im "EPortfolie" eingerichtet. Dabei handelt es sich um [InscrybMDE](https://github.com/Inscryb/inscryb-markdown-editor). Sobald der Button "Speichern & weiter" gedrückt wird, wird der aktuelle Text der im Editor steht in die DB gespeichert und nicht wie erst vorgesehen in die Cloud. Dabei wird in die DB in die Tabelle "researchReport" ein neuer Eintrag geschrieben. Diese Tabelle hat die Spalten:
 * ID - Id des jeweiligen Eintrages - Fortlaufend
 * groupId - Id der Gruppe des Authors des jeweiligen Eintrages, sodass je Gruppe gespeichert wird und nur einer je Gruppe einen Entrag gestelten muss, aber alle Mitglieder es können
 * projectId - Id des Projektes für den der Eintrag gemacht wurde
