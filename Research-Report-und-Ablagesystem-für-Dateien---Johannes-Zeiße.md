@@ -61,6 +61,8 @@ Weitere Datein im FE:
 
 ![Titel](https://i.imgur.com/QrM9RGW.png)
 
+Im unteren Bereich dieser 8 pages befindet sich ein "Progress Bar". Hier wird die Reihenfolge der 8 Einzelschritte/Kategorien angezeigt. Der aktuelle Schritt ist dabei in grüner Schrift kenntlich gemacht. Falls der Student Schritte überspringen möchte oder zu einem bestimmten Schritt zurück möchte, kann er in diesem Progress Bar auf eine Kategorie drücken und gelangt sofort dort zur Bearbeitung.  
+ACHTUNG: Bei der Navigation in der Progress Bar werden keine Editorinhalte gespeichert!!!  
 Im BE in ResearchReportView.js ist festgehalten wohin nach dem Speichern und Zurück-button weitergelitet werden soll. So entfallen Codewiederholungen im FE:
 
         switch (category) {
