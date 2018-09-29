@@ -39,18 +39,39 @@ Hier werden die Ergebnisse der Forschung ausgwertet
 # Entwicklungsprozess
 Nach der Konzeptionsphase und einer kurzen Einführung startete der Implementierungsprozess. Als erstes wurde die Interfaces erstellt um zu zeigen, was gemacht werden soll und um anderen die Möglichkeit zu bieten Anforderungen zu stellen.
 Anschließend wurden im Frontend die Pages erstellt. Die "Startseite" zur Erstellung eines Research Reports finden man im Menü unter dem Punkt "Bericht". Von hieraus gelangt man zuerst auf eine Übersichtsseite.
-Es existieren zum Research Report insgesamt 9 Pages:
+Es existieren zum Research Report insgesamt 9 Pages. Für die Pages wurde jeweils eine JSP erstellt.Um das Design einheitlich und komfortabel zu gestalten wurde für die 8 Pages der Kategorien eine design CSS Datei erstellt die in Kombination mit Grid für einen optimalen Aufbau sorgen soll. Die Übersichtsseite hat eine eigene CSS erhalten.
+
 #### Overview
-Auf dieser Seite sollen fertige Research Reports und Feedbacks in Listenform angezeigt werden. (Wurde bisher nur als Placeholder eingeführt). Außerdem kann hier ein gesamter Report hochgeladen werden anstatt die Einzelschritte zur Erstellung zu gehen.
+Auf dieser Seite sollen fertige Research Reports und Feedbacks in Listenform angezeigt werden. (Wurde bisher nur als Placeholder eingeführt). Außerdem kann hier ein gesamter Report hochgeladen werden anstatt die Einzelschritte zur Erstellung zu gehen. 
+* Seitenaufbau in create-overview.jsp
+* Seitendesign in researchReportOverview.css
+* Funktionalität in createReportOverview.js und researchReportUpload.js
 
 ![Overview](https://i.imgur.com/utZaLAS.png)
 
 #### Titel to Auswertung
 
+Bei den 8 Pages mit den jeweiligen Kategorien ist ein Editor wie im "EPortfolie" eingerichtet. Dabei handelt es sich um [InscrybMDE](https://github.com/Inscryb/inscryb-markdown-editor). Sobald der Button 
+
+* Seitenaufbau in create-[Kategorie-Name].jsp
+* Seitendesign in researchReport.css
+* Funktionalität in createReportNavigation.js und researchReportUpload.js
+
 ![Titel](https://i.imgur.com/QrM9RGW.png)
 
 #### File Upload
 
+Der File-Upload wurde derzeit mit [Filepond](https://pqina.nl/filepond/) anstatt Owncloud gemacht. Dazu wurden in den jeweiligen JSPs die Skripte Importiert:
+* href="https://unpkg.com/filepond/dist/filepond.css" rel="stylesheet" für das Design von Filepond
+* src="https://unpkg.com/filepond/dist/filepond.js" für die Funktionalität von Filepond
+
+<br>Und für das Plugin "Filepond Image Preview":
+
+* href="https://unpkg.com/filepond-plugin-image-preview/dist/filepond-plugin-image-preview.css" rel="stylesheet" für das Design von Filepond Image Preview
+* src="https://unpkg.com/filepond-plugin-image-preview/dist/filepond-plugin-image-preview.js"
+für die Funktionalität von Filepond Image Preview
+
 ![Upload](https://i.imgur.com/F7QUIjC.png)
 
 # Ausblick
+Eine Übersichtsseite der Reports mit allen erstellten Reports des Studenten und seinen erhaltenen Feedbacks würde zur Übersicht beitragen. Außerdem muss der File-Upload angepasst werden. Dabei msus entweder das BE für Filepond angepasst werden oder falls ein Owncloudserver vorhanden ist muss dieseer Integriert werden.
