@@ -1,7 +1,5 @@
 # Peerfeedback
 
-***
-
 ## Recherche
 
 ### Peerfeedback
@@ -78,8 +76,7 @@ Bevor Sie die Applikation starten, befolgen Sie bitte diese Anweisungen:
 
 Nach dem Login kommen Sie auf die Übersicht der Studenten. Dort sind Ihre Projekte gelistet. In dem Fall das Projekt „gemeinsamForschen“. Hier sehen Sie den Namen des Projektes, sowie die letzten Beiträge, hier dargestellt als „dummy“. Außerdem können Sie den Status des Projektes sehen, welcher sich im „Dossier Feedback“ befindet. 
 
-![](C:/Users/katha/Desktop/GF_meins/studenten_uebersicht.png)
-
+![Student-Übersicht](https://github.com/juliandehne/fltrail/blob/peerfeedback/gemeinsamforschen/src/main/webapp/libs/img/studenten_uebersicht.png)
 
 Klicken Sie auf den Projektnamen um zur Projekt-Übersicht zu gelangen.
 Datei	Beschreibung
@@ -87,8 +84,11 @@ overview-student.jsp	Zeigt das Fronend für die Student-Übersicht
 overview-student.js	Erzeugt die Projekte, in der Student eingetragen ist 
 
 **Projekt-Übersicht**
+
 Sie befinden sich nun auf der Projekt-Übersicht-Seite. Hier sehen Sie die letzten Beiträge der Studenten innerhalb ihres Projekt. Neben den Beiträgen befindet sich ein Button „feedback“. Dieser erscheint nur bei den Beiträgen von Studenten, die auch mit Ihnen in einer Gruppe sind. Das heißt, hier Sie können nur denen Feedback geben. 
- 
+
+![Projekt-Übersicht](https://github.com/juliandehne/fltrail/blob/peerfeedback/gemeinsamforschen/src/main/webapp/libs/img/projekt_uebersicht.png)
+
 Klicken Sie auf „feedback“.
 Datei	Beschreibung
 student-project.jsp	Zeigt das Fronend für die Student-Übersicht
@@ -105,6 +105,8 @@ Sehen Sie hierzu den Eintrag im Wiki zu Annotation.
 Hier können Sie Ihr Feedback geben. 
 Sie könne die Kategorie des Dokument, welches Sie feedbacken möchten und den Empfänger wählen. Darunter erscheint ein Editor, wo der Feedbackgeber sein Feedback eintragen 
 Der Aufbau der Seite ist wie beim „EPortfolio“ eingerichtet. Bei der Erstellung des Editors für die Feedbackeingabe handelt es sich um IncrybMDE. 
+
+![Ansicht für die Feedbackeingabe](https://github.com/juliandehne/fltrail/blob/peerfeedback/gemeinsamforschen/src/main/webapp/libs/img/givefeedback.png)
  
 Schreiben Sie eine Nachricht in den Editor und klicken Sie auf „Senden“. 
 Sobald Sie „Senden“ gedrückt haben, wird der eingegebene Text in die DB in der Tabelle „peerfeedback“ gespeichert.
@@ -130,6 +132,8 @@ give-feedback.js	Erzeugt den Editor, sendet Feedback
 Um empfangene Feedbacks einzusehen, gibt es auf jeder Seite links oben ein Brief-Icon. Wird dieser geklickt, so gelangt man auf die Feedback Übersicht. 
 Wird auf „Empfangen“ geklickt, so werden auf der linken Seite die Sender angezeigt. Wird auf einer der gelisteten Sender geklickt, dann erscheinen auf der rechten Seite die Feedback-Texte. 
 Wird auf „Gesendet“ geklickt, so werden auf der linken Seite die Empfänger angezeigt. Wird auf einer der gelisteten Empfänger geklickt, dann erscheinen auch auf der rechten Seite die Feedback-Texte. 
+
+![Übersicht über die Feedback-Nachrichten](https://github.com/juliandehne/fltrail/blob/peerfeedback/gemeinsamforschen/src/main/webapp/libs/img/viewfeedback_recieved.png)
  
 Datei	Beschreibung
 view-feedback.jsp	Zeigt das Fronend für die Feedback-Nachrichten
