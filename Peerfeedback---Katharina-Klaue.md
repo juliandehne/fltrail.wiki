@@ -5,11 +5,16 @@
 ### Peerfeedback
 
 Um den Lernprozess optimal zu unterstützen, wird Peerfeedback verwendet. Peerfeedback definiert die Beziehung von einem Feedbackgeber zu einem Feedbackempfänger. Feedbackgeber und -empfänger werden Peers genannt. Die Peers befinden sich bei ihrem Lernprozess auf einer ähnlichen Qualitätsstufe. Peers haben keine tutorielle Beziehungen, sind somit also gleichgestellt und das Feedback wird nicht benotet. 
+
 Die Unterschiede von Peerfeedback und allgemeinen Feedback ist, das beim allgemeinen Feedback Feedbackgeber und Feedbackempfänger nicht den gleichen oder ähnlichen Lernprozess haben müssen. Zudem kann hier auch hierachieübergreifend Feedback gegeben werden und das Feedback kann benotet werden.
+
 Unterschied zu Peer Assessment (Falchikov): 
 Peer-Assessment ist definiert als die Bewertung/Benotung der Arbeit oder Leistung von Peers anhand von festgelegten Kriterien. Die beiden Begriffe Peer Feedback und Peer Assessment sind unterschiedlich zu betrachten, dass Peer-Feedback erfolgt in erster Linie über ausführliche Kommentare ohne formelle Noten/Bewertung, während Peer Assessment bewertend in Bezug auf Noten ist. (Falchikov, 2001)
+
 Peerfeedback stützt das selbstständige Lernen und den Umgang mit fremden Texten, da es das Verständnis verbessert und damit den Lernprozess fördert. 
+
 Sowohl das Erhalten, als auch das Geben von Feedback kann oftmals schwierig sein. Peerfeedback verringert diese emotionalen Hürden, da durch den direkten Textbezug ein gezielteres Feedback ermöglicht und durch die Beziehung auf Augenhöhe die Annahme eines Feedbacks erleichtert wird.
+
 Es existieren verschiedene  Arten von Peerfeedback: mündlich, schriftlich, direkt, indirekt, online, offline, persönlich oder anonym.  Online Peerfeedback ist zeitnäher und meist individueller als offline Peerfeedback in einer gestützten Online-Lernumgebung. Online Peerfeedback ist meist in schriftlichen Form gehalten und kann neutraler sein als z.B. ein Face-to-Face Feedback. Außerdem gibt es dabei mehr und sogar bessere Möglichkeiten sein Feedback zu geben und zu empfangen. Auch kann man eine Art Community mit seiner Gruppe aufzubauen (Blog, Chat etc.). 
 
 ### Feedback-Aufbau
@@ -91,6 +96,7 @@ Folgende Dateien werden dabei verwendet:
 | overview-student.js | Erzeugt die Projekte, in der Student eingetragen ist | 
 
 
+
 **Projekt-Übersicht**
 
 Sie befinden sich nun auf der Projekt-Übersicht-Seite. Hier sehen Sie die letzten Beiträge der Studenten innerhalb ihres Projekts. Neben den Beiträgen befindet sich ein Button „feedback“. Dieser erscheint nur bei den Beiträgen von Studenten, die auch mit Ihnen in einer Gruppe sind. Das heißt, hier Sie können nur denen Feedback geben. 
@@ -107,10 +113,12 @@ Folgende Dateien werden dabei verwendet:
 | student-project.js | Erzeugt die Beiträge der Studenten innerhalb des Projekts | 
 
 
+
 **Annotation**
 
 In diesem Abschnitt können Sie das Dokument lesen und Annotationen erstellen.
 Klicken Sie auf „Weiter“.
+
 Sehen Sie hierzu den Eintrag im Wiki zu Annotation.
 
 
@@ -145,6 +153,7 @@ Folgende Dateien werden dabei verwendet:
 | give-feedback.js | Erzeugt den Editor, sendet Feedback | 
 
 	
+
 **Prozess Feedback entgegennehmen**
 
 Um empfangene Feedbacks einzusehen, gibt es auf jeder Seite links oben ein Brief-Icon. Wird dieser geklickt, so gelangt man auf die Feedback Übersicht. 
@@ -162,6 +171,7 @@ Folgende Dateien werden dabei verwendet:
 | viewfeedback.css | Design der Seite |
  
 	
+
 **Peerfeedback-Möglichkeiten**
 
 Die Feedbackfunktion ist in diesem Projekt nach dem Konzept des Peerfeedback umgesetzt worden und beinhaltet den Austausch von Peer zu Peer. Dennoch gibt es noch weitere Möglichkeiten das Modul Peerfeedback weiterzuentwickeln.  
