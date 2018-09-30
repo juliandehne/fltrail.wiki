@@ -16,6 +16,7 @@ Peer-Assessment ist definiert als die Bewertung/Benotung der Arbeit oder Leistun
 ### Feedback-Sandwich/Aufbau
 
 Feedback können/ sollten einer Struktur und Regeln folgen. Hierbei gibt es unterschiedliche Stile. Generell kann der Aufbau wie folgt erfolgen:
+
 1. 	Beginne das Feedback mit etwas Positiven
 2. 	Äußere dein Feedback
 3. 	Beende das Feedback mit etwas Positiven
@@ -28,10 +29,12 @@ Dieser Aufbau wird auch als Feedback-Sandwich bezeichnet.
 * 	das könnte man besser machen, z. B. durch ...
 
 Weitere Regeln für Feedback sind:
+
 * 	Feedback soll den/die andere/n nicht analysieren, sondern Ihren subjektiven Eindruck verdeutlichen.
 * 	Feedback sollte möglichst unmittelbar erfolgen.
 
 Für das Feedback geben sollten folgende Regeln beachtet werden:
+
 * 	Verwenden Sie konkrete Beschreibungen, nicht allgemeine Bewertungen
 * 	Gutes Feedback folgt einer klaren Linie und ist sachlich korrekt
 * 	Halten Sie das Feedback in verdaulichen „Portionen“. 
@@ -40,6 +43,7 @@ Für das Feedback geben sollten folgende Regeln beachtet werden:
 * 	Feedback sollte auch und gerade positive Gefühle und Beobachtungen umfassen, nicht nur negative oder kritische Wahrnehmungen ansprechen
 
 Für das Feedback nehmen sollten folgende Regeln beachtet werden:
+
 * 	Feedback-Nehmer sollten das angenommene Feedback als Ergänzung ihrer Selbsteinschätzung sehen und als Austausch von neuen Aspekten
 * 	Überprüfen Sie, was Sie als Feedback erhalten haben
 * 	Sollten Aspekte eines Feedbacks unverständlich oder uneindeutig sein, sollten diese unmittelbar geklärt werden
@@ -48,7 +52,9 @@ Für das Feedback nehmen sollten folgende Regeln beachtet werden:
 
 Im Folgenden wird erklärt wie Peerfeedback in diesem Projekt umgesetzt wurde.
 Die Peers sind die Teilnehmer eines Projekts. Innerhalb eines Projektes werden die Teilnehmer in Gruppen eingeteilt. Peers können nur innerhalb ihrer Gruppe Feedback geben und entgegennehmen. Wenn ein Gruppenteilnehmer ein Dokument hochgeladen hat, so kann ein Feedback darauf gegeben werden. 
+
 Dokumente können mit folgenden Kategorien hochgeladen:
+
 * 	Titel - Titel des Forschungsberichts
 * 	Recherche - Stand der Forschung zu dem Thema 
 * 	Literaturverzeichnis - Quellenverzeichnis
@@ -67,6 +73,7 @@ In der Projekt-Übersicht der Studenten sind die hochgeladenen Beiträge zusehen
 
 Bitte führen Sie „intellij“ als Administrator aus.
 Bevor Sie die Applikation starten, befolgen Sie bitte diese Anweisungen:
+
 1.	Vergewissern Sie sich, dass alle SQL-Skripte ausgeführt wurden
 2.	Die Tabelle „users“, „projects“, „projectuser“, „groupuser“ sowie „peerfeedback“ sollten mit Testdaten gefüllt sein
 3.	Verwenden Sie für den Login den User „testsudent1“
@@ -79,9 +86,14 @@ Nach dem Login kommen Sie auf die Übersicht der Studenten. Dort sind Ihre Proje
 ![Student-Übersicht](https://github.com/juliandehne/fltrail/blob/peerfeedback/gemeinsamforschen/src/main/webapp/libs/img/studenten_uebersicht.png)
 
 Klicken Sie auf den Projektnamen um zur Projekt-Übersicht zu gelangen.
-Datei	Beschreibung
-overview-student.jsp	Zeigt das Fronend für die Student-Übersicht
-overview-student.js	Erzeugt die Projekte, in der Student eingetragen ist 
+
+Folgende Dateien werden dabei verwendet:
+
+| Datei| Beschreibung |
+|-------------|------------|
+| overview-student.jsp | Zeigt das Fronend für die Student-Übersicht | 
+| overview-student.js | Erzeugt die Projekte, in der Student eingetragen ist | 
+
 
 **Projekt-Übersicht**
 
@@ -90,15 +102,21 @@ Sie befinden sich nun auf der Projekt-Übersicht-Seite. Hier sehen Sie die letzt
 ![Projekt-Übersicht](https://github.com/juliandehne/fltrail/blob/peerfeedback/gemeinsamforschen/src/main/webapp/libs/img/projekt_uebersicht.png)
 
 Klicken Sie auf „feedback“.
-Datei	Beschreibung
-student-project.jsp	Zeigt das Fronend für die Student-Übersicht
-student-project.js	Erzeugt die Beiträge der Studenten innerhalb des Projekts
+
+Folgende Dateien werden dabei verwendet:
+
+| Datei| Beschreibung |
+|-------------|------------|
+| student-project.jsp | Zeigt das Fronend für die Student-Übersicht | 
+| student-project.js | Erzeugt die Beiträge der Studenten innerhalb des Projekts | 
+
 
 **Annotation**
 
 In diesem Abschnitt können Sie das Dokument lesen und Annotationen erstellen.
 Klicken Sie auf „Weiter“.
 Sehen Sie hierzu den Eintrag im Wiki zu Annotation.
+
 
 **Peerfeedback**
 
@@ -123,10 +141,12 @@ Die Tabelle ist folgendermaßen aufgebaut:
 
 Während des ganzen Prozesses können Sie jederzeit zurückspringen. 
 
-Datei	Beschreibung
-give-feedback.jsp	Zeigt das Fronend für das Geben von Feedback
-give-feedback.js	Erzeugt den Editor, sendet Feedback 
+| Datei| Beschreibung |
+|-------------|------------|
+| give-feedback.jsp | Zeigt das Fronend für das Geben von Feedback | 
+| give-feedback.js | Erzeugt den Editor, sendet Feedback | 
 
+	
 **Prozess Feedback entgegennehmen**
 
 Um empfangene Feedbacks einzusehen, gibt es auf jeder Seite links oben ein Brief-Icon. Wird dieser geklickt, so gelangt man auf die Feedback Übersicht. 
@@ -134,12 +154,14 @@ Wird auf „Empfangen“ geklickt, so werden auf der linken Seite die Sender ang
 Wird auf „Gesendet“ geklickt, so werden auf der linken Seite die Empfänger angezeigt. Wird auf einer der gelisteten Empfänger geklickt, dann erscheinen auch auf der rechten Seite die Feedback-Texte. 
 
 ![Übersicht über die Feedback-Nachrichten](https://github.com/juliandehne/fltrail/blob/peerfeedback/gemeinsamforschen/src/main/webapp/libs/img/viewfeedback_recieved.png)
- 
-Datei	Beschreibung
-view-feedback.jsp	Zeigt das Fronend für die Feedback-Nachrichten
-view-feedback.js	Erzeugt Nachrichten mit Sender und Empfänger der Feedbacks
-viewfeedback.css	Design der Seite
 
+| Datei| Beschreibung |
+|-------------|------------|
+|view-feedback.jsp | Zeigt das Fronend für die Feedback-Nachrichten | 
+| view-feedback.js | Erzeugt Nachrichten mit Sender und Empfänger der Feedbacks |
+| viewfeedback.css | Design der Seite |
+ 
+	
 **Peerfeedback-Möglichkeiten**
 
 Das Peerfeedback ist in diesem Projekt umgesetzt worden und beinhaltet den Austausch von Peer zu Peer. Dennoch gibt es noch weitere Möglichkeiten des Modul Peerfeedback weiterzuentwickeln.  
