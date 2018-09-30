@@ -4,16 +4,15 @@
 
 ### Peerfeedback
 
-Um den Lernprozess optimal zu unterstützen, wird Peerfeedback verwendet. Peerfeedback definiert die Beziehung von dem Feedbackgeber zum Feedbackempfänger. Feedbackgeber und -empfänger werden Peers genannt. Die Peers befinden bei ihrem Lernprozess sich auf einer ähnlichen Qualitätsstufe. Peers haben keine tutorielle Beziehungen und die Feedbacks werden nicht benotet. 
-Peerfeedback stützt das selbstständige Lernen und den Umgang mit fremden Texten. Es fördert außerdem den Lernprozess und verbessert das Verständnis. 
-Generell kann es schwierig sein, Feedback zu erhalten. Hier kann Peerfeedback kann ein gezieltes und schnelles Feedback ermöglichen. 
-Peerfeedback kann auf verschiedene Art und Weise verwendet werden. Arten von Feedback wären mündlich, schriftlich, direkt, indirekt, persönlich oder anonym.  
-Online Peerfeedback ist zeitnaher und meist individueller als „Offline“ Peerfeedback in einer gestützten Online-Lernumgebung. Online Peerfeedback ist gibt es meist in einer schriftlichen Form und kann neutraler sein als z.B. ein Face-to-Face Feedback. Außerdem gibt es dabei mehr und sogar bessere Möglichkeiten sein Feedback zu geben und zu empfangen. Auch kann eine Art Community mit seiner Gruppe aufzubauen (Blog, Chat etc.). 
+Um den Lernprozess optimal zu unterstützen, wird Peerfeedback verwendet. Peerfeedback definiert die Beziehung von einem Feedbackgeber zu einem Feedbackempfänger. Feedbackgeber und -empfänger werden Peers genannt. Die Peers befinden sich bei ihrem Lernprozess auf einer ähnlichen Qualitätsstufe. Peers haben keine tutorielle Beziehungen, sind somit also gleichgestellt und das Feedback wird nicht benotet. 
 Die Unterschiede von Peerfeedback und allgemeinen Feedback ist, das beim allgemeinen Feedback Feedbackgeber und Feedbackempfänger nicht den gleichen oder ähnlichen Lernprozess haben müssen. Zudem kann hier auch hierachieübergreifend Feedback gegeben werden und das Feedback kann benotet werden.
-Unterschied zu Peer Assessment (nach Falchikov): 
+Unterschied zu Peer Assessment (Falchikov): 
 Peer-Assessment ist definiert als die Bewertung/Benotung der Arbeit oder Leistung von Peers anhand von festgelegten Kriterien. Die beiden Begriffe Peer Feedback und Peer Assessment sind unterschiedlich zu betrachten, dass Peer-Feedback erfolgt in erster Linie über ausführliche Kommentare ohne formelle Noten/Bewertung, während Peer Assessment bewertend in Bezug auf Noten ist. (Falchikov, 2001)
+Peerfeedback stützt das selbstständige Lernen und den Umgang mit fremden Texten, da es das Verständnis verbessert und damit den Lernprozess fördert. 
+Sowohl das Erhalten, als auch das Geben von Feedback kann oftmals schwierig sein. Peerfeedback verringert diese emotionalen Hürden, da durch den direkten Textbezug ein gezielteres Feedback ermöglicht und durch die Beziehung auf Augenhöhe die Annahme eines Feedbacks erleichtert wird.
+Es existieren verschiedene  Arten von Peerfeedback: mündlich, schriftlich, direkt, indirekt, online, offline, persönlich oder anonym.  Online Peerfeedback ist zeitnäher und meist individueller als offline Peerfeedback in einer gestützten Online-Lernumgebung. Online Peerfeedback ist meist in schriftlichen Form gehalten und kann neutraler sein als z.B. ein Face-to-Face Feedback. Außerdem gibt es dabei mehr und sogar bessere Möglichkeiten sein Feedback zu geben und zu empfangen. Auch kann man eine Art Community mit seiner Gruppe aufzubauen (Blog, Chat etc.). 
 
-### Feedback-Sandwich/Aufbau
+### Feedback-Aufbau
 
 Feedback können/ sollten einer Struktur und Regeln folgen. Hierbei gibt es unterschiedliche Stile. Generell kann der Aufbau wie folgt erfolgen:
 
@@ -23,15 +22,11 @@ Feedback können/ sollten einer Struktur und Regeln folgen. Hierbei gibt es unte
 
 Dieser Aufbau wird auch als Feedback-Sandwich bezeichnet.
 
+Hilfestellungen für Formulierungen:
+
 * 	das hat mir gut gefallen, weil ...
-*       das habe ich nicht verstanden, weil ...
-* 	an diesem Punkt habe ich aufgehört zuzuhören, weil ...
+* das habe ich nicht verstanden, weil ...
 * 	das könnte man besser machen, z. B. durch ...
-
-Weitere Regeln für Feedback sind:
-
-* 	Feedback soll den/die andere/n nicht analysieren, sondern Ihren subjektiven Eindruck verdeutlichen.
-* 	Feedback sollte möglichst unmittelbar erfolgen.
 
 Für das Feedback geben sollten folgende Regeln beachtet werden:
 
@@ -48,10 +43,10 @@ Für das Feedback nehmen sollten folgende Regeln beachtet werden:
 * 	Überprüfen Sie, was Sie als Feedback erhalten haben
 * 	Sollten Aspekte eines Feedbacks unverständlich oder uneindeutig sein, sollten diese unmittelbar geklärt werden
 
-## Peerfeedbacks im Projekt
+## Peerfeedback im Projekt
 
 Im Folgenden wird erklärt wie Peerfeedback in diesem Projekt umgesetzt wurde.
-Die Peers sind die Teilnehmer eines Projekts. Innerhalb eines Projektes werden die Teilnehmer in Gruppen eingeteilt. Peers können nur innerhalb ihrer Gruppe Feedback geben und entgegennehmen. Wenn ein Gruppenteilnehmer ein Dokument hochgeladen hat, so kann ein Feedback darauf gegeben werden. 
+Die Peers sind die Teilnehmer eines Projekts. Innerhalb eines Projektes werden die Teilnehmer in Gruppen eingeteilt. Peers können nur innerhalb ihrer Gruppe Feedback geben und entgegennehmen. Sobald ein Gruppenteilnehmer ein Dokument hochgeladen hat, kann ein Feedback dazu gegeben werden.  
 
 Dokumente können mit folgenden Kategorien hochgeladen:
 
@@ -67,7 +62,8 @@ Dokumente können mit folgenden Kategorien hochgeladen:
 Jedes Gruppenmitglied sollte ein Feedback bekommen und geben.
 
 ### Prozess Feedback geben
-In der Projekt-Übersicht der Studenten sind die hochgeladenen Beiträge zusehen. Hier kann auf einen Beitrag geklickt werden, um Feedback zu geben. Als erstes können Annotationen zu dem Dokument erstellt werden, darauf folgt dann die Eingabe und Absenden des Feedbacks. 
+
+In der Projekt-Übersicht der Studenten sind die hochgeladenen Beiträge zusehen. Hier kann auf einen Beitrag geklickt werden, um Feedback zu geben. Als erstes können Annotationen zu dem Dokument erstellt werden, darauf folgt dann die Eingabe und das Absenden des Feedbacks.  
 
 **Vor dem Start**
 
@@ -97,7 +93,7 @@ Folgende Dateien werden dabei verwendet:
 
 **Projekt-Übersicht**
 
-Sie befinden sich nun auf der Projekt-Übersicht-Seite. Hier sehen Sie die letzten Beiträge der Studenten innerhalb ihres Projekt. Neben den Beiträgen befindet sich ein Button „feedback“. Dieser erscheint nur bei den Beiträgen von Studenten, die auch mit Ihnen in einer Gruppe sind. Das heißt, hier Sie können nur denen Feedback geben. 
+Sie befinden sich nun auf der Projekt-Übersicht-Seite. Hier sehen Sie die letzten Beiträge der Studenten innerhalb ihres Projekts. Neben den Beiträgen befindet sich ein Button „feedback“. Dieser erscheint nur bei den Beiträgen von Studenten, die auch mit Ihnen in einer Gruppe sind. Das heißt, hier Sie können nur denen Feedback geben. 
 
 ![Projekt-Übersicht](https://github.com/juliandehne/fltrail/blob/peerfeedback/gemeinsamforschen/src/main/webapp/libs/img/projekt_uebersicht.png)
 
@@ -121,7 +117,7 @@ Sehen Sie hierzu den Eintrag im Wiki zu Annotation.
 **Peerfeedback**
 
 Hier können Sie Ihr Feedback geben. 
-Sie könne die Kategorie des Dokument, welches Sie feedbacken möchten und den Empfänger wählen. Darunter erscheint ein Editor, wo der Feedbackgeber sein Feedback eintragen 
+Sie können die Kategorie des Dokuments, für welches Sie Feedback geben möchten und den Empfänger wählen. Darunter erscheint ein Editor, in das der Feedbackgeber sein Feedback eintragen kann.
 Der Aufbau der Seite ist wie beim „EPortfolio“ eingerichtet. Bei der Erstellung des Editors für die Feedbackeingabe handelt es sich um IncrybMDE. 
 
 ![Ansicht für die Feedbackeingabe](https://github.com/juliandehne/fltrail/blob/peerfeedback/gemeinsamforschen/src/main/webapp/libs/img/givefeedback.png)
@@ -141,6 +137,8 @@ Die Tabelle ist folgendermaßen aufgebaut:
 
 Während des ganzen Prozesses können Sie jederzeit zurückspringen. 
 
+Folgende Dateien werden dabei verwendet:
+
 | Datei| Beschreibung |
 |-------------|------------|
 | give-feedback.jsp | Zeigt das Fronend für das Geben von Feedback | 
@@ -150,22 +148,30 @@ Während des ganzen Prozesses können Sie jederzeit zurückspringen.
 **Prozess Feedback entgegennehmen**
 
 Um empfangene Feedbacks einzusehen, gibt es auf jeder Seite links oben ein Brief-Icon. Wird dieser geklickt, so gelangt man auf die Feedback Übersicht. 
-Wird auf „Empfangen“ geklickt, so werden auf der linken Seite die Sender angezeigt. Wird auf einer der gelisteten Sender geklickt, dann erscheinen auf der rechten Seite die Feedback-Texte. 
-Wird auf „Gesendet“ geklickt, so werden auf der linken Seite die Empfänger angezeigt. Wird auf einer der gelisteten Empfänger geklickt, dann erscheinen auch auf der rechten Seite die Feedback-Texte. 
+Wird auf „Empfangen“ geklickt, so werden auf der linken Seite die Sender angezeigt, von denen man bereits Feedback empfangen hat. Wird auf einer der gelisteten Sender geklickt, dann erscheinen auf der rechten Seite die gegebenen Feedback-Texte. 
+Wird auf „Gesendet“ geklickt, so werden auf der linken Seite die Empfänger angezeigt, denen man selbst Feedback gesendet hat. Wird auf einer der gelisteten Empfänger geklickt, dann erscheinen auch auf der rechten Seite die gegebenen Feedback-Texte. 
 
 ![Übersicht über die Feedback-Nachrichten](https://github.com/juliandehne/fltrail/blob/peerfeedback/gemeinsamforschen/src/main/webapp/libs/img/viewfeedback_recieved.png)
 
+Folgende Dateien werden dabei verwendet:
+
 | Datei| Beschreibung |
 |-------------|------------|
-|view-feedback.jsp | Zeigt das Fronend für die Feedback-Nachrichten | 
+| view-feedback.jsp | Zeigt das Fronend für die Feedback-Nachrichten | 
 | view-feedback.js | Erzeugt Nachrichten mit Sender und Empfänger der Feedbacks |
 | viewfeedback.css | Design der Seite |
  
 	
 **Peerfeedback-Möglichkeiten**
 
-Das Peerfeedback ist in diesem Projekt umgesetzt worden und beinhaltet den Austausch von Peer zu Peer. Dennoch gibt es noch weitere Möglichkeiten des Modul Peerfeedback weiterzuentwickeln.  
-Der Feedbackempfänger könnte noch den Feedbackgeber zu dem gegebenen Feedback ein Feedback geben. Dann bekommt der Feedbackgeber ebenfalls eine Rückmeldung und kann diese auch für sich nutzen. Damit könnte die Qualität der Feedbacks gesteigert werden. Dieses Feature war für dieses Projekt vorgesehen, konnte aber nicht umgesetzt werden. 
-Auch könnten die Mitglieder einer Gruppe, Mitglieder einer anderen Gruppe Feedback geben.
-Eine andere Möglichkeit wäre Peerfeedback mit Gamification zu verbinden. Hierbei könnten zum Beispiel Punkte für gegebene Feedbacks gesammelt werden oder durch Errungenschaften erreicht man höhere Level. 
+Die Feedbackfunktion ist in diesem Projekt nach dem Konzept des Peerfeedback umgesetzt worden und beinhaltet den Austausch von Peer zu Peer. Dennoch gibt es noch weitere Möglichkeiten das Modul Peerfeedback weiterzuentwickeln.  
+Der Feedbackempfänger könnte noch den Feedbackgeber zu dem gegebenen Feedback ein Feedback zurückgeben. Dann bekommt der Feedbackgeber ebenfalls eine Rückmeldung und kann diese auch für sich nutzen. Damit könnte die Qualität der Feedbacks gesteigert werden. Dieses Feature war für dieses Projekt vorgesehen, konnte aber nicht umgesetzt werden. 
+Eine andere Möglichkeit wäre Peerfeedback mit Gamification zu verbinden. Hierbei könnten zum Beispiel Punkte für gegebene Feedbacks gesammelt werden und man erreicht Errungenschaften oder höhere Level. 
+
+
+
+## Literatur
+
+Falchikov, N. (2001) Learning together: peer tutoring in higher education (London, Routledge Falmer).
+
 
