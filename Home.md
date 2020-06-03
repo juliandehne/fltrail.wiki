@@ -7,7 +7,6 @@ Teilnehmer:
 * Johannes Zeiße
 * Katharina Klaue
 * Ludwig Weihmann
-* Martin Stähr
 * Thomas Schnaak
 * Sven Ivan Julian Kästle
 * Mirjam Labrenz
